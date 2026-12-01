@@ -1,0 +1,12 @@
+.DS_Store
+.provenance/
+.provenance-manifest
+.server_logs/
+.vscode/
+.vercel/
+*.zip
+build/*
+!build/dev/
+build/dev/*
+!build/dev/javascript/
+build/dev/javascript/**/*.map
